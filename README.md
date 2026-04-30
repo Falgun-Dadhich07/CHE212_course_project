@@ -56,6 +56,7 @@ Both the Iterative Optimization and Direct Integration methodologies yielded hig
 ## Authors
 
 **CHE212 - Group 11**
+
 Falgun Dadhich | Thorat Prathmesh Shyam | Smira Jaitley | Rajinder Kumar
 
 Please refer to the technical report & presentation slide stored in the `docs/` folder for the exact thermodynamic equations and detailed theoretical derivations.
